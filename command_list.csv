@@ -1,0 +1,70 @@
+    1  clear
+    2  cd Git
+    3  -c && rm ~/.bash_history
+    4  history -c && rm ~/.bash_history
+    5  rm ~/.zsh_history\n
+    6  exec zsh\n
+    7  cd ~/Desktop/Git\n
+    8  git clone https://github.com/trystanangeli-lang/HW_10.git
+    9  cd HW_10\n
+   10  ls\n
+   11  touch text_ignore.txt\n
+   12  ls\n
+   13  git status\n
+   14  clear
+   15  ls\n
+   16  cat .gitignore\n
+   17  echo "text_ignore.txt" >> .gitignore\n
+   18  git status\n
+   19  echo ".DS_Store" >> .gitignore\n
+   20  cat .gitignore\n
+   21  git add .gitignore\ngit commit -m "Add text_ignore.txt and .DS_Store to .gitignore"\n
+   22  nano .gitignore\n
+   23  git checkout -- .gitignore\n
+   24  cd ~/Desktop/Git/HW_10\n
+   25  git status\n
+   26  rm .gitignore.save\n
+   27  nano .gitignore\n
+   28  cd ~/Desktop/Git/HW_10\n
+   29  git checkout -- .gitignore
+   30  rm -f text_ignore.txt .gitignore.save
+   31  ls -a\n
+   32  touch text_ignore.txt\n
+   33  echo "text_ignore.txt" >> .gitignore\n
+   34  cat .gitignore\n
+   35  git status\n
+   36  nano .gitignore\n
+   37  cd ~/Desktop/Git/HW_10\n
+   38  git reset --hard\n
+   39  rm -f text_ignore.txt .gitignore.save\n
+   40  git status\n
+   41  clean
+   42  clean
+   43  cd ~/Desktop/Git/HW_10\n
+   44  touch text_ignore.txt\n
+   45  echo "text_ignore.txt" >> .gitignore
+   46  echo ".DS_Store" >> .gitignore\n
+   47  cat .gitignore\n
+   48  cat > .gitignore <<EOL\n### AL ###\n#Template for AL projects for Dynamics 365 Business Central\n#launch.json folder\n.vscode/\n#Cache folder\n.alcache/\n#Symbols folder\n.alpackages/\n#Snapshots folder\n.snapshots/\n#Testing Output folder\n.output/\n#Extension App-file\n*.app\n#Rapid Application Development File\nrad.json\n#Translation Base-file\n*.g.xlf\n#License-file\n*.flf\n#Test results file\nTestResults.xml\ntext_ignore.txt\n.DS_Store\nEOL\n
+   49  cat .gitignore\n
+   50  git add .gitignore\n
+   51  git commit -m "Fix .gitignore formatting for Task 1"\n
+   52  git status\n
+   53  clear
+   54  cd ~/Desktop/Git/HW_10\n
+   55  touch main_test.txt
+   56  git add .\n
+   57  git commit -m "Add main_test.txt for Task 2"\n
+   58  git status\n
+   59  git checkout -b develop\n
+   60  touch develop_test.txt\n
+   61  git add .\n
+   62  git commit -m "Add develop_test.txt for Task 3"\n
+   63  echo "just a small change" >> develop_test.txt\n
+   64  git status\n
+   65  git add .\n
+   66  git commit -m "Update develop_test.txt with small change for Task 3"\n
+   67  git status\n
+   68  git checkout main\n
+   69  git merge develop\n
+   70  git log --oneline\n
